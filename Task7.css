@@ -1,0 +1,14 @@
+body{
+  font-weight: bold;
+  font-size: 30px;
+}
+
+body > div:nth-of-type(n+3):nth-of-type(-n+5) {
+  color: red;
+}
+p  {
+  display: inline;
+}
+
+
+

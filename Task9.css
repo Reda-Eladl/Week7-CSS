@@ -1,0 +1,12 @@
+body{
+  font-weight: bold;
+  font-size: 30px;
+}
+
+div:not(.no-need) div:nth-last-of-type(2)  {
+  color: red;
+}
+p  {
+  display: inline;
+}
+

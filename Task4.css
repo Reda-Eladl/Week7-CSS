@@ -1,0 +1,15 @@
+body{
+  font-weight: bold;
+  font-size: 30px;
+}
+
+div.main.red{
+  color: red;
+}
+p.main.red{
+  display: inline;
+}
+
+
+
+
